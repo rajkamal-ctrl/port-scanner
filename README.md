@@ -1,8 +1,6 @@
 Python Port Scanner
 A lightweight, TCP Port Scanner built using Python. This tool scans a target host for open ports, identifies available services, and displays the scanning results directly in the terminal.
 
-
-
 Features
 TCP port scanning
 Customizable port range
@@ -11,16 +9,11 @@ Basic service identification
 Command-line argument support
 Scanning progress indicator
 Banner grabbing (if supported by the target service)
-
-
-
 Technologies Used
 Python 3
 Socket Programming
+ThreadPoolExecutor
 Argparse
-
-
-
 Project Structure
 port-scanner/
 │
@@ -29,9 +22,6 @@ port-scanner/
 └── screenshots/
     ├── scan_result.png
     └── help_menu.png
-
-
-
 Installation
 Clone the repository:
 
@@ -55,19 +45,17 @@ Note: Adjust the commands above if your script uses different argument names or 
 
 Screenshots
 Port Scanning Results
-Command-Line Help
+Port Scanner Results
 
+Command-Line Help
+Help Menu
 
 How It Works
 Accepts a target IP address or hostname.
 Identifies the ports to scan.
 Uses Python socket programming to establish TCP connections.
-Executes multiple port scans concurrently using ThreadPoolExecutor.
 Identifies open ports and attempts basic service detection.
 Displays the results in the terminal.
-
-
-
 Learning Outcomes
 Through this project, I gained practical experience with:
 
@@ -75,9 +63,6 @@ Python socket programming
 TCP networking fundamentals
 Command-line argument parsing
 Basic network reconnaissance concepts
-
-
-
 Disclaimer
 This tool is developed for educational purposes and authorized security testing only. Scan only systems that you own or have explicit permission to test.
 
